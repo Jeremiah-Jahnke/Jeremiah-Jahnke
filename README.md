@@ -1,16 +1,14 @@
-## Hi there 👋
+## About Me
 
-<!--
-**Jeremiah-Jahnke/Jeremiah-Jahnke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- I'm 20 years old.
+- I'm currently exploring:
+  - Hardware hacking
+  - Software hacking
+  - Game hacking
+  - Offensive and defensive security
+  - Low-level systems development
 
-Here are some ideas to get you started:
+## Current Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Guardian](https://github.com/Jeremiah-Jahnke/Guardian)**: A LAN monitoring and device blocking tool.
+- **SimpleOS**: An independent operating system designed for hardware, software, and game hacking. (In development)
